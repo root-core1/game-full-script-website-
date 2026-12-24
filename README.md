@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="preview_1600x800.png" width="100%" alt="Root-Hunter1 banner">
-</p>
-
 # ApexGamer — Top-up Website: Full Setup Guide
 
 This project is a game top-up / wallet website.
